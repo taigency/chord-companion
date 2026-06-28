@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/lyrics-api/:path*",
+      "destination": "https://api.lyrics.ovh/:path*"
+    }
+  ]
+}

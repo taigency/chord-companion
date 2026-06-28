@@ -1,0 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html, body {
+  overscroll-behavior: none;
+}
+
+body {
+  background-color: #0d1117;
+  color: #e2e8f0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  min-height: 100dvh;
+}
+
+/* Chord-over-lyrics display */
+.lyrics-block {
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.lyric-line {
+  padding-top: 1.6em;
+  margin-bottom: 0.15em;
+  position: relative;
+  user-select: none;
+}
+
+.chord-token {
+  position: relative;
+  display: inline;
+}
+
+.chord-label {
+  position: absolute;
+  top: -1.55em;
+  left: 0;
+  color: #60a5fa;
+  font-weight: 700;
+  font-size: 0.78em;
+  white-space: nowrap;
+  cursor: pointer;
+  letter-spacing: 0.01em;
+  padding: 1px 3px;
+  border-radius: 3px;
+  transition: background 0.15s;
+}
+
+.chord-label:hover,
+.chord-label:active {
+  background: rgba(96, 165, 250, 0.18);
+  color: #93c5fd;
+}
+
+/* Section name chips */
+.section-chip {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #475569;
+  margin-bottom: 6px;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 3px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #334155; border-radius: 2px; }
+
+/* Smooth scroll for auto-scroll */
+.auto-scroll-container {
+  scroll-behavior: auto;
+}
